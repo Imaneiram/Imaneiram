@@ -25,5 +25,4 @@ agents. Open to remote opportunities globally.
 
   
 
----
-> *"I'm not trying to replace AI. I'm building the systems that make it useful."*
+
